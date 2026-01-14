@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "OiuXXN28VrY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ps169\\chubb\\Backend\\Chubb.PolicyPortal.Application\\Chubb.PolicyPortal.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ps169\\.nuget\\packages\\automapper\\12.0.1\\automapper.12.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

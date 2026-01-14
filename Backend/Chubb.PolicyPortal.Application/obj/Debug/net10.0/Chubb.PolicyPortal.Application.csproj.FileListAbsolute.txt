@@ -1,0 +1,15 @@
+C:\Users\ps169\chubb\Backend\Chubb.PolicyPortal.Application\bin\Debug\net10.0\Chubb.PolicyPortal.Application.deps.json
+C:\Users\ps169\chubb\Backend\Chubb.PolicyPortal.Application\bin\Debug\net10.0\Chubb.PolicyPortal.Application.dll
+C:\Users\ps169\chubb\Backend\Chubb.PolicyPortal.Application\bin\Debug\net10.0\Chubb.PolicyPortal.Application.pdb
+C:\Users\ps169\chubb\Backend\Chubb.PolicyPortal.Application\bin\Debug\net10.0\Chubb.PolicyPortal.Domain.dll
+C:\Users\ps169\chubb\Backend\Chubb.PolicyPortal.Application\bin\Debug\net10.0\Chubb.PolicyPortal.Domain.pdb
+C:\Users\ps169\chubb\Backend\Chubb.PolicyPortal.Application\obj\Debug\net10.0\Chubb.PolicyPortal.Application.csproj.AssemblyReference.cache
+C:\Users\ps169\chubb\Backend\Chubb.PolicyPortal.Application\obj\Debug\net10.0\Chubb.PolicyPortal.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ps169\chubb\Backend\Chubb.PolicyPortal.Application\obj\Debug\net10.0\Chubb.PolicyPortal.Application.AssemblyInfoInputs.cache
+C:\Users\ps169\chubb\Backend\Chubb.PolicyPortal.Application\obj\Debug\net10.0\Chubb.PolicyPortal.Application.AssemblyInfo.cs
+C:\Users\ps169\chubb\Backend\Chubb.PolicyPortal.Application\obj\Debug\net10.0\Chubb.PolicyPortal.Application.csproj.CoreCompileInputs.cache
+C:\Users\ps169\chubb\Backend\Chubb.PolicyPortal.Application\obj\Debug\net10.0\Chubb.Po.D992DFEB.Up2Date
+C:\Users\ps169\chubb\Backend\Chubb.PolicyPortal.Application\obj\Debug\net10.0\Chubb.PolicyPortal.Application.dll
+C:\Users\ps169\chubb\Backend\Chubb.PolicyPortal.Application\obj\Debug\net10.0\refint\Chubb.PolicyPortal.Application.dll
+C:\Users\ps169\chubb\Backend\Chubb.PolicyPortal.Application\obj\Debug\net10.0\Chubb.PolicyPortal.Application.pdb
+C:\Users\ps169\chubb\Backend\Chubb.PolicyPortal.Application\obj\Debug\net10.0\ref\Chubb.PolicyPortal.Application.dll

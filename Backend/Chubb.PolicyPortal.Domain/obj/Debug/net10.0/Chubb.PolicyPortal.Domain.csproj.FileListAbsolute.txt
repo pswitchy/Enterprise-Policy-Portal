@@ -1,0 +1,11 @@
+C:\Users\ps169\chubb\Backend\Chubb.PolicyPortal.Domain\bin\Debug\net10.0\Chubb.PolicyPortal.Domain.deps.json
+C:\Users\ps169\chubb\Backend\Chubb.PolicyPortal.Domain\bin\Debug\net10.0\Chubb.PolicyPortal.Domain.dll
+C:\Users\ps169\chubb\Backend\Chubb.PolicyPortal.Domain\bin\Debug\net10.0\Chubb.PolicyPortal.Domain.pdb
+C:\Users\ps169\chubb\Backend\Chubb.PolicyPortal.Domain\obj\Debug\net10.0\Chubb.PolicyPortal.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ps169\chubb\Backend\Chubb.PolicyPortal.Domain\obj\Debug\net10.0\Chubb.PolicyPortal.Domain.AssemblyInfoInputs.cache
+C:\Users\ps169\chubb\Backend\Chubb.PolicyPortal.Domain\obj\Debug\net10.0\Chubb.PolicyPortal.Domain.AssemblyInfo.cs
+C:\Users\ps169\chubb\Backend\Chubb.PolicyPortal.Domain\obj\Debug\net10.0\Chubb.PolicyPortal.Domain.csproj.CoreCompileInputs.cache
+C:\Users\ps169\chubb\Backend\Chubb.PolicyPortal.Domain\obj\Debug\net10.0\Chubb.PolicyPortal.Domain.dll
+C:\Users\ps169\chubb\Backend\Chubb.PolicyPortal.Domain\obj\Debug\net10.0\refint\Chubb.PolicyPortal.Domain.dll
+C:\Users\ps169\chubb\Backend\Chubb.PolicyPortal.Domain\obj\Debug\net10.0\Chubb.PolicyPortal.Domain.pdb
+C:\Users\ps169\chubb\Backend\Chubb.PolicyPortal.Domain\obj\Debug\net10.0\ref\Chubb.PolicyPortal.Domain.dll

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Chubb.PolicyPortal.API/Chubb.PolicyPortal.API.csproj" />
+  <Project Path="Chubb.PolicyPortal.Application/Chubb.PolicyPortal.Application.csproj" />
+  <Project Path="Chubb.PolicyPortal.Domain/Chubb.PolicyPortal.Domain.csproj" />
+  <Project Path="Chubb.PolicyPortal.Infrastructure/Chubb.PolicyPortal.Infrastructure.csproj" />
+</Solution>
